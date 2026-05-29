@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configuracoes locais
+.vscode/
+.idea/
+
+# Notebooks e checkpoints
+.ipynb_checkpoints/
+
+# Arquivos temporarios
+*.tmp
+*.temp
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
